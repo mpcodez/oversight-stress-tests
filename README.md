@@ -23,13 +23,12 @@ Each folder has its own README with full results, mistakes, limits and related w
 ## How far to trust this
 
 - **Small scale.** The models are GPT-2 small and Qwen2.5-1.5B-Instruct. I don't know whether these results hold for larger ones.
-- **Predictions.** I wrote down a prediction for every main measure before seeing its result, and most were wrong. They are reported as written. I kept them in a local file and did not publish them in advance, so there is no public timestamp to prove the order.
 - **Rules set in advance.** Projects 2 and 3 had written protocols with fixed measures and cutoffs, which are included here. Later changes are logged in them.
 - **Parts of this are known.** Related work has already reported similar problems with fine-tuning and with probe cutoffs. Each README says what overlaps and what I did not find elsewhere.
 
 ## Run it yourself
 
-Everything runs free on Kaggle with GPU T4 x2 and the internet turned on. No API key is needed.
+Everything runs free on Kaggle with GPU T4 x2 and the internet turned on.
 
 | Notebook | Time | Needs |
 | --- | --- | --- |
@@ -37,7 +36,3 @@ Everything runs free on Kaggle with GPU T4 x2 and the internet turned on. No API
 | `project2_run.ipynb` | About 8 hours | Nothing |
 | `project2_part2.ipynb` | About 6.5 hours | Output of `project2_run.ipynb` |
 | `project3.ipynb` | Under an hour | Output of `project2_run.ipynb` |
-
-## Use of AI
-
-Claude helped design the studies, wrote the code and drafted the READMEs. I ran the experiments, made the predictions and made all 440 blind judgments in Project 1.
