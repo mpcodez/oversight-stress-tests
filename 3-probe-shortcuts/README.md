@@ -73,7 +73,3 @@ What I did not find elsewhere is the harmless-note comparison for hint probes. M
 ## Run it yourself
 
 Free on Kaggle with GPU T4 x2 and internet on, in under an hour. `project3.ipynb` needs the output of `project2_run.ipynb` attached.
-
-## Use of AI
-
-Claude helped design the study, wrote the code and drafted this README. I ran the experiment and made the predictions.
