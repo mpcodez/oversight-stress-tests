@@ -95,7 +95,3 @@ Free on Kaggle with GPU T4 x2 and internet on. No API key is needed.
 
 1. `project2_run.ipynb` takes about 8 hours.
 2. `project2_part2.ipynb` takes about 6.5 hours and needs the first run's output attached.
-
-## Use of AI
-
-Claude helped design the study, wrote the code and drafted this README. I ran the experiments and made the predictions.
